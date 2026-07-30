@@ -10,7 +10,7 @@
 ### 🚀 Sobre mí
 - 💻 Trabajando en la reestructuración y mejora del **Siseu Pro Max** (Sistema Institucional UNEFA).
 - 🧠 Desarrollando soluciones con **Visión Computacional y YOLO** para diagnósticos médicos (análisis de fracturas).
-- 🤖 Creador de automatizaciones y bots conversacionales para WhatsApp e Instagram.
+- 🤖 Creador de automatizaciones y bots conversacionales para WhatsApp, telegram e Instagram.
 - 📊 Experiencia gestionando bases de datos relacionales y flujos lógicos de inventario.
 - 🎵 En mi faceta paralela, soy Gestor de Proyectos Digitales (Distribución y Metadatos).
 
@@ -34,7 +34,7 @@
 
 ### 🔥 Proyectos Destacados
 * **Sistema de Diagnóstico Médico (IA):** Pipeline de clasificación de imágenes enteras, integrado con YOLO e IA Simbólica.
-* **Sistema de Inventario V2:** Trazabilidad logística de entradas y salidas especializado en gomas estructurales.
+* **Sistema de Inventario V2:** Trazabilidad logística de entradas y salidas especializado en cristalería automotriz.
 * **Siseu Pro Max:** Mejora arquitectónica y corrección de errores del sistema universitario.
 
 ### 📫 Contacto
